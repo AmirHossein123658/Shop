@@ -66,6 +66,7 @@ python StoreMe.py
 
 ## 🛠️ تکنولوژی‌های استفاده‌شده
 
+نکته: از هوش مصنوعی فقط در نوشتن این فایل استفاده شده است 
 - Python
 - Variables & Constants
 - While Loops
